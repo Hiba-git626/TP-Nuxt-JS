@@ -1,0 +1,18 @@
+<script setup>
+useSeoMeta({ title: 'À propos — Sora', description: 'Découvre la philosophie de sélection de Sora Shop.' })
+</script>
+
+<template>
+  <div class="container-wide about-page">
+    <div class="about-heading"><p class="eyebrow">À PROPOS DE SORA</p><h1 class="display-title">Faire de la place<br />pour <em>l’essentiel.</em></h1></div>
+    <div class="about-body">
+      <div class="about-art"><span class="about-art-circle"></span><span class="about-art-line"></span><span class="about-art-letter">S.</span><span class="about-art-caption">SIMPLE, SINCÈRE, SORA</span></div>
+      <div class="about-copy"><p class="lead-copy">Sora est une boutique-école née d’une idée simple : le quotidien mérite de belles choses.</p><p>Nous parcourons un catalogue de démonstration pour rassembler des pièces qui nous parlent. Un vêtement bien coupé, un accessoire utile, un objet qu’on est heureux de retrouver chaque matin.</p><p>Cette application est un exercice Nuxt 3 : elle interroge Fake Store API pour présenter les produits, leurs catégories, leurs prix et leurs détails. Les données servent à découvrir les routes dynamiques et la composition par composants.</p><NuxtLink to="/products" class="hero-button focus-ring">Voir la sélection <span>↗</span></NuxtLink></div>
+    </div>
+    <div class="about-values"><div><span>01</span><h2>Curiosité</h2><p>Explorer avant de choisir.</p></div><div><span>02</span><h2>Simplicité</h2><p>Garder ce qui compte.</p></div><div><span>03</span><h2>Durabilité</h2><p>Préférer les pièces qui durent.</p></div></div>
+  </div>
+</template>
+
+<style scoped>
+.about-page{padding-top:67px;padding-bottom:35px}.about-heading{text-align:center}.about-heading .eyebrow{color:#809069}.about-heading h1{margin:16px 0 0;color:#1b382f;font-size:clamp(44px,6vw,70px);font-weight:600;line-height:1.03}.about-heading h1 em{color:#819367;font-family:Georgia,serif;font-weight:400}.about-body{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:10%;max-width:940px;margin:55px auto 65px}.about-art{position:relative;display:grid;place-items:center;min-height:340px;overflow:hidden;background:#e5e9dd}.about-art-circle{width:218px;height:218px;border:1px solid #83956d;border-radius:50%;box-shadow:0 0 0 20px #e5e9dd,0 0 0 21px #adb9a0,0 0 0 54px #e5e9dd,0 0 0 55px #bec8b4}.about-art-line{position:absolute;width:280px;height:1px;transform:rotate(-36deg);background:#8da07a}.about-art-letter{position:absolute;color:#345744;font-family:Georgia,serif;font-size:126px;font-style:italic}.about-art-caption{position:absolute;bottom:18px;left:19px;color:#72816c;font-size:7px;letter-spacing:.17em}.about-copy .lead-copy{margin-top:0;color:#314d3e;font-family:Georgia,serif;font-size:22px;line-height:1.5}.about-copy>p:not(.lead-copy){color:#798277;font-size:11px;line-height:1.9}.about-copy .hero-button{margin-top:13px}.about-values{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;border-top:1px solid #dfdfd4;padding-top:21px}.about-values>div{padding:10px 15px}.about-values span{color:#8a9a74;font-size:9px;letter-spacing:.13em}.about-values h2{margin:14px 0 5px;color:#2b4838;font-family:Georgia,serif;font-size:20px;font-weight:400}.about-values p{margin:0;color:#848b7e;font-size:10px}@media(max-width:700px){.about-page{padding-top:40px}.about-body{grid-template-columns:1fr;gap:28px;margin:35px auto 43px}.about-art{min-height:260px}.about-art-circle{width:160px;height:160px}.about-art-letter{font-size:96px}.about-copy .lead-copy{font-size:20px}.about-values{gap:5px}.about-values>div{padding:7px 4px}.about-values h2{font-size:16px}.about-values p{font-size:8px;line-height:1.5}}
+</style>
